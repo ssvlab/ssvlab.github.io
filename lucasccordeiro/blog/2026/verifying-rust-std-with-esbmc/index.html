@@ -364,7 +364,7 @@
   <header class="post-header">
     <h1 class="post-title">Verifying Rust's standard library with ESBMC</h1>
     <p class="post-meta">
-      Created on November 27, 2026
+      Created on November 30, 2026
       by Lucas C. Cordeiro and Rafael Sá Menezes
       
       
@@ -538,7 +538,7 @@ pub const unsafe fn unchecked_mul(self, rhs: Self) -&gt; Self
 <p>In 85 of the 96 harnesses, we attributed the slowdown to pointer encoding.</p>
 
 <p>In CBMC, a pointer is a pair made of an object number and an offset.
-In these harnesses, through “–object-bits 12”, the top 12 bits of a 64-bit pointer hold the object number while the other 52 bits hold the offset.
+In these harnesses, through “--object-bits 12”, the top 12 bits of a 64-bit pointer hold the object number while the other 52 bits hold the offset.
 The pointer’s bits are the object number and offset, so <code class="language-plaintext highlighter-rouge">ptr as usize</code> is <code class="language-plaintext highlighter-rouge">object &lt;&lt; 52 | offset</code>, and casting an integer back to a pointer splits it the same way.</p>
 
 <p>ESBMC gives each object its own address range. Every integer-to-pointer cast adds range constraints over every object in the program, and Rust’s slice and pointer code casts constantly.</p>
