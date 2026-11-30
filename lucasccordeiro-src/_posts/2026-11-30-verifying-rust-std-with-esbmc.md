@@ -112,7 +112,7 @@ CBMC has no option that leaves addresses open. Changing the flag value does not 
 
 Most of ESBMC's timeouts come from an address model that refuses to assume a layout, and that same model catches the address bugs Kani's layout hides. Copying CBMC's encoding would buy speed and lose that.
 
-Having different tools checking the same benchmarks can only increase trustworthiness. Both CBMC and ESBMC use complementary techniques, and many design choices can lead to what this post noticed.
+Having different tools checking the same benchmarks can only increase trustworthiness. Both CBMC and ESBMC use complementary techniques, and many design choices can lead to what this blog noticed.
 
 
 ## References
