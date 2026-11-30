@@ -539,7 +539,7 @@ pub const unsafe fn unchecked_mul(self, rhs: Self) -&gt; Self
 
 <h2 id="esbmc-vs-cbmc-memory-encodings">ESBMC vs CBMC memory encodings</h2>
 
-<p>In 85 of the 96 harnesses, we attributed the slowdown to pointer encoding.</p>
+<p>In 85 of the 96 unsolved harnesses, we attributed the slowdown to pointer encoding.</p>
 
 <p>In CBMC, a pointer is a pair made of an object number and an offset.
 In these harnesses, through “--object-bits 12”, the top 12 bits of a 64-bit pointer hold the object number while the other 52 bits hold the offset.

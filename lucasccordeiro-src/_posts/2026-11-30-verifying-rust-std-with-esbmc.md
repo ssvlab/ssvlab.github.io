@@ -71,7 +71,7 @@ The other 96 harnesses run out of time (95) or memory (1). Seventy of them are i
 
 ## ESBMC vs CBMC memory encodings
 
-In 85 of the 96 harnesses, we attributed the slowdown to pointer encoding.
+In 85 of the 96 unsolved harnesses, we attributed the slowdown to pointer encoding.
 
 In CBMC, a pointer is a pair made of an object number and an offset.
 In these harnesses, through "\-\-object-bits 12", the top 12 bits of a 64-bit pointer hold the object number while the other 52 bits hold the offset.
