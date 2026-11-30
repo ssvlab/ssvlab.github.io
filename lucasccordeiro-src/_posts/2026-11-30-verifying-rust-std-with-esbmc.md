@@ -12,11 +12,11 @@ related_posts: false
 
 Safe Rust is safe only if every library built on `unsafe` is sound {% cite jung2018rustbelt --file blog --style ieee %}. This includes the standard library, where fundamental constructs such as `Vec` and `String` rely on raw pointers, uninitialized memory, and compiler intrinsics {% cite qin2020understanding --file blog --style ieee %}. For example, memory-safety bugs have been found in the standard library itself {% cite xu2022memory --file blog --style ieee %}, including a buffer overflow in `VecDeque::reserve` ([CVE-2018-1000657](https://nvd.nist.gov/vuln/detail/CVE-2018-1000657)). The compiler has also soundness issues, e.g., one, open since 2015, lets safe code create a dangling reference ([rust-lang/rust#25860](https://github.com/rust-lang/rust/issues/25860)).
 
-The [Verifying the Rust Standard Library](https://github.com/model-checking/verify-rust-std) challenge, run by the Rust Foundation, turns the standard library's unsafe code into proof obligations {% cite cook2026verifying --file blog --style ieee %}. Most of these proof obligations are currently verified through Kani {% cite delmas2026kani --file blog --style ieee %}. Kani uses CBMC as its backend and proof engine, and ESBMC supports its GOTO binary format {% cite dantas2026esbmc --style ieee %}.
+The [Verifying the Rust Standard Library](https://github.com/model-checking/verify-rust-std) challenge, run by the Rust Foundation, turns the standard library's unsafe code into proof obligations {% cite cook2026verifying --file blog --style ieee %}. Most of these proof obligations are currently verified through Kani {% cite delmas2026kani --file blog --style ieee %}. Kani uses CBMC as its proof engine, and ESBMC supports its GOTO binary format {% cite dantas2026esbmc --style ieee %}.
 
 Over the last few months, we've focused on improving compatibility between ESBMC and Kani. Currently, we can verify 1,792 out of the 1,888 (94.9%) harnesses. In all of those, ESBMC agrees with Kani's verdict. However, as we show later, performance differs.
 
-In this post, we will show how ESBMC can complement a proof that CBMC has done. Specifically, ESBMC does not fix where objects are placed in memory, so when a property depends on addresses, a proof from ESBMC holds for every valid placement, not just one.
+In this blog, we will show how ESBMC can complement a proof that CBMC has done. Specifically, ESBMC does not fix where objects are placed in memory, so when a property depends on addresses, a proof from ESBMC holds for every valid placement, not just one.
 
 ## A harness
 
