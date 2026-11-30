@@ -446,7 +446,7 @@ pub const unsafe fn unchecked_mul(self, rhs: Self) -&gt; Self
 <span class="p">}</span>
 </code></pre></div></div>
 
-<p>Kani’s compiler translates each harness from MIR, the form of Rust the compiler uses for borrow checking, into a CBMC GOTO binary. Everything specific to Rust is settled in that step: how each type is laid out in memory, and where each overflow and bounds check goes. Kani then hands the binary to CBMC, and ESBMC reads the same file (Figure 1).</p>
+<p>Kani’s compiler translates each harness from the Mid-level Intermediate Representation (MIR), the form of Rust the compiler uses for borrow checking, into a CBMC GOTO binary. Everything specific to Rust is settled in that step: how each type is laid out in memory, and where each overflow and bounds check goes. Kani then hands the binary to CBMC, and ESBMC reads the same file (Figure 1).</p>
 
 <p><img src="/lucasccordeiro/assets/img/blog/2026-11-25-esbmc-kani-pipeline.svg" alt="A Rust harness goes through kani-compiler to a CBMC GOTO binary, harness.out. Two back ends read the binary: Kani's own (goto-instrument and CBMC) and ESBMC through esbmc --binary." style="width:100%;height:auto;background:#fff;padding:8px;border-radius:4px"></p>
 
