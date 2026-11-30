@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 374" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<rect width="720" height="374" fill="#fff"/>
+<rect x="150" y="12" width="12" height="12" rx="2" fill="#257de0"/><text x="168" y="22" fill="#191919">Agrees with Kani</text>
+<rect x="320" y="12" width="12" height="12" rx="2" fill="#f47230"/><text x="338" y="22" fill="#191919">No verdict (out of time or memory)</text>
+<line x1="150.0" y1="38" x2="150.0" y2="344" stroke="#e6e6e6"/><text x="150.0" y="362" fill="#666666" font-size="12" text-anchor="middle">0</text>
+<line x1="214.5" y1="38" x2="214.5" y2="344" stroke="#e6e6e6"/><text x="214.5" y="362" fill="#666666" font-size="12" text-anchor="middle">100</text>
+<line x1="279.0" y1="38" x2="279.0" y2="344" stroke="#e6e6e6"/><text x="279.0" y="362" fill="#666666" font-size="12" text-anchor="middle">200</text>
+<line x1="343.5" y1="38" x2="343.5" y2="344" stroke="#e6e6e6"/><text x="343.5" y="362" fill="#666666" font-size="12" text-anchor="middle">300</text>
+<line x1="408.1" y1="38" x2="408.1" y2="344" stroke="#e6e6e6"/><text x="408.1" y="362" fill="#666666" font-size="12" text-anchor="middle">400</text>
+<line x1="472.6" y1="38" x2="472.6" y2="344" stroke="#e6e6e6"/><text x="472.6" y="362" fill="#666666" font-size="12" text-anchor="middle">500</text>
+<line x1="537.1" y1="38" x2="537.1" y2="344" stroke="#e6e6e6"/><text x="537.1" y="362" fill="#666666" font-size="12" text-anchor="middle">600</text>
+<text x="140" y="63.0" fill="#191919" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">num</text>
+<rect x="150" y="50.0" width="388.4" height="18" fill="#257de0"><title>num: 602 of 604 agree, 2 no verdict</title></rect>
+<path d="M540.4,50.0 h0.0 a2,2 0 0 1 2,2 v14 a2,2 0 0 1 -2,2 h-0.0 z" fill="#f47230"><title>num: 602 of 604 agree, 2 no verdict</title></path>
+<text x="550.4" y="63.0" fill="#191919">602 of 604 <tspan fill="#666666">(99.7%)</tspan></text>
+<text x="140" y="93.0" fill="#191919" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">intrinsics</text>
+<rect x="150" y="80.0" width="245.8" height="18" fill="#257de0"><title>intrinsics: 381 of 394 agree, 13 no verdict</title></rect>
+<path d="M397.8,80.0 h4.4 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-4.4 z" fill="#f47230"><title>intrinsics: 381 of 394 agree, 13 no verdict</title></path>
+<text x="414.2" y="93.0" fill="#191919">381 of 394 <tspan fill="#666666">(96.7%)</tspan></text>
+<text x="140" y="123.0" fill="#191919" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">ptr</text>
+<rect x="150" y="110.0" width="241.3" height="18" fill="#257de0"><title>ptr: 374 of 383 agree, 9 no verdict</title></rect>
+<path d="M393.3,110.0 h1.8 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-1.8 z" fill="#f47230"><title>ptr: 374 of 383 agree, 9 no verdict</title></path>
+<text x="407.1" y="123.0" fill="#191919">374 of 383 <tspan fill="#666666">(97.7%)</tspan></text>
+<text x="140" y="153.0" fill="#191919" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">slice</text>
+<rect x="150" y="140.0" width="91.6" height="18" fill="#257de0"><title>slice: 142 of 212 agree, 70 no verdict</title></rect>
+<path d="M243.6,140.0 h41.2 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-41.2 z" fill="#f47230"><title>slice: 142 of 212 agree, 70 no verdict</title></path>
+<text x="296.8" y="153.0" fill="#191919">142 of 212 <tspan fill="#666666">(67.0%)</tspan></text>
+<text x="140" y="183.0" fill="#191919" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">convert</text>
+<path d="M150.0,170.0 h118.6 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-118.6 z" fill="#257de0"><title>convert: 190 of 190 agree, 0 no verdict</title></path>
+<text x="280.6" y="183.0" fill="#191919">190 of 190 <tspan fill="#666666">(100%)</tspan></text>
+<text x="140" y="213.0" fill="#191919" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">mem</text>
+<path d="M150.0,200.0 h21.8 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-21.8 z" fill="#257de0"><title>mem: 40 of 40 agree, 0 no verdict</title></path>
+<text x="183.8" y="213.0" fill="#191919">40 of 40 <tspan fill="#666666">(100%)</tspan></text>
+<text x="140" y="243.0" fill="#191919" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">time</text>
+<path d="M150.0,230.0 h11.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-11.5 z" fill="#257de0"><title>time: 24 of 24 agree, 0 no verdict</title></path>
+<text x="173.5" y="243.0" fill="#191919">24 of 24 <tspan fill="#666666">(100%)</tspan></text>
+<text x="140" y="273.0" fill="#191919" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">alloc</text>
+<path d="M150.0,260.0 h5.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-5.0 z" fill="#257de0"><title>alloc: 14 of 14 agree, 0 no verdict</title></path>
+<text x="167.0" y="273.0" fill="#191919">14 of 14 <tspan fill="#666666">(100%)</tspan></text>
+<text x="140" y="303.0" fill="#191919" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">ffi</text>
+<rect x="150" y="290.0" width="8.4" height="18" fill="#257de0"><title>ffi: 13 of 14 agree, 1 no verdict</title></rect>
+<path d="M160.4,290.0 h0.0 a2,2 0 0 1 2,2 v14 a2,2 0 0 1 -2,2 h-0.0 z" fill="#f47230"><title>ffi: 13 of 14 agree, 1 no verdict</title></path>
+<text x="170.4" y="303.0" fill="#191919">13 of 14 <tspan fill="#666666">(92.9%)</tspan></text>
+<text x="140" y="333.0" fill="#191919" text-anchor="end" >9 smaller modules</text>
+<rect x="150" y="320.0" width="7.7" height="18" fill="#257de0"><title>9 smaller modules: 12 of 13 agree, 1 no verdict</title></rect>
+<path d="M159.7,320.0 h0.0 a2,2 0 0 1 2,2 v14 a2,2 0 0 1 -2,2 h-0.0 z" fill="#f47230"><title>9 smaller modules: 12 of 13 agree, 1 no verdict</title></path>
+<text x="169.7" y="333.0" fill="#191919">12 of 13 <tspan fill="#666666">(92.3%)</tspan></text>
+<line x1="150" y1="38" x2="150" y2="344" stroke="#666666"/>
+</svg>
