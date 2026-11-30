@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Verifying Rust's standard library with ESBMC"
-date: 2026-11-27
+date: 2026-11-30
 author: Lucas C. Cordeiro and Rafael Sá Menezes
 meta: 5 min read
 description: Every Kani proof of the Rust standard library rests on one engine, CBMC. We checked all 1,888 of them with ESBMC, on the same binaries. It agrees on 94.9% with no wrong verdict; getting there taught us where a second engine's cost really lies.
@@ -70,7 +70,7 @@ The other 96 harnesses run out of time (95) or memory (1). Seventy of them are i
 In 85 of the 96 harnesses, we attributed the slowdown to pointer encoding.
 
 In CBMC, a pointer is a pair made of an object number and an offset.
-In these harnesses, through "--object-bits 12", the top 12 bits of a 64-bit pointer hold the object number while the other 52 bits hold the offset.
+In these harnesses, through "\-\-object-bits 12", the top 12 bits of a 64-bit pointer hold the object number while the other 52 bits hold the offset.
 The pointer's bits are the object number and offset, so `ptr as usize` is `object << 52 | offset`, and casting an integer back to a pointer splits it the same way.
 
 ESBMC gives each object its own address range. Every integer-to-pointer cast adds range constraints over every object in the program, and Rust's slice and pointer code casts constantly.
