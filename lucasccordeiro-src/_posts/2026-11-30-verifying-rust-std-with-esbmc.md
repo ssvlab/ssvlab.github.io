@@ -63,6 +63,10 @@ ESBMC agrees with Kani on 1,792 harnesses and fails to reach a verdict on the ot
 | `ffi` | 14 | 13 (92.9%) | 1 |
 | 9 smaller modules | 13 | 12 | 1 |
 
+<img src="{{ '/assets/img/blog/2026-11-30-esbmc-kani-results.svg' | relative_url }}" alt="Horizontal bar chart of ESBMC's results by module. Each bar splits into harnesses where ESBMC agrees with Kani and harnesses with no verdict. num 602 of 604, intrinsics 381 of 394, ptr 374 of 383, slice 142 of 212, convert 190 of 190, mem 40 of 40, time 24 of 24, alloc 14 of 14, ffi 13 of 14, and 9 smaller modules 12 of 13. Slice has by far the largest no-verdict share." style="width:100%;height:auto;background:#fff;padding:8px;border-radius:4px">
+
+*Figure 2. ESBMC's results by module. Blue counts the harnesses where ESBMC agrees with Kani; orange counts those where it runs out of time or memory.*
+
 The other 96 harnesses run out of time (95) or memory (1). Seventy of them are in `slice`. CBMC solves all 96 on the same machine, with a median of 8.5 s and a maximum of 340 s, so why is ESBMC struggling?
 
 ## ESBMC vs CBMC memory encodings
