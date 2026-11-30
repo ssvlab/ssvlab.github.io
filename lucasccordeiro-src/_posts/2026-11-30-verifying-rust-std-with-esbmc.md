@@ -44,7 +44,7 @@ Kani's compiler translates each harness from the Mid-level Intermediate Represen
 
 *Figure 1. Kani compiles each harness to a CBMC GOTO binary. CBMC is Kani's back end; ESBMC reads the same binary.*
 
-We took all 1,888 harnesses in verify-rust-std at the merge of [#766](https://github.com/model-checking/verify-rust-std/pull/766), compiled by the Kani commit the challenge's CI pins (`53cb531`): 1,236 contract harnesses such as the one above and 652 plain `#[kani::proof]` harnesses. Kani's own CI verifies all 1,888 as expected, which means success for 1,772 and a failing check for the other 116 (for example, a harness marked `should_panic`). Each tool was limited to 900 s and 15 GB per harness on one core under BenchExec. We used ESBMC with k-induction for most harnesses; for a harness with a loop contract, it replaces the loop with its invariant. Both tools assumed that `malloc` never fails.
+We took all 1,888 harnesses in verify-rust-std at the merge of [#766](https://github.com/model-checking/verify-rust-std/pull/766), compiled by the Kani commit the challenge's CI pins (`53cb531`): 1,236 contract harnesses such as the one above and 652 plain `#[kani::proof]` harnesses. Kani's own CI verifies all 1,888 as expected, which means success for 1,772 and a failing check for the other 116 (for example, a harness marked `should_panic`). Each tool was limited to 900 s and 15 GB per harness on one core under BenchExec {% cite beyer2019reliable --file blog --style ieee %}. We used ESBMC with k-induction for most harnesses; for a harness with a loop contract, it replaces the loop with its invariant. Both tools assumed that `malloc` never fails.
 
 ## Results
 
