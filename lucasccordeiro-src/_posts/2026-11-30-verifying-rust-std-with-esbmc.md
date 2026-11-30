@@ -18,7 +18,7 @@ Over the last few months, we've focused on improving compatibility between ESBMC
 
 In this blog, we will describe how ESBMC can complement a proof that CBMC has done. Specifically, ESBMC does not fix where objects are placed in memory, so when a property depends on addresses, a proof from ESBMC holds for every valid placement, not just one.
 
-## A harness
+## A Rust harness example
 
 Here is one of the challenge's harnesses. `unchecked_mul` multiplies without an overflow check, so a product that overflows is undefined behavior. A `requires` clause says when a call is safe, and a macro generates one harness per integer type; for `i8`:
 
