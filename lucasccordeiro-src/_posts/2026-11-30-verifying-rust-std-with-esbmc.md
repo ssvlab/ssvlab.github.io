@@ -48,20 +48,7 @@ We took all 1,888 harnesses in verify-rust-std at the merge of [#766](https://gi
 
 ## Results
 
-ESBMC agrees with Kani on 1,792 harnesses and fails to reach a verdict on the others. Agreement barely depends on the kind of harness (1,175 of 1,236 contract harnesses, 617 of 652 plain proofs), but it depends a lot on the module:
-
-| Module | Harnesses | Agree | No verdict |
-|---|---|---|---|
-| `num` | 604 | 602 (99.7%) | 2 |
-| `intrinsics` | 394 | 381 (96.7%) | 13 |
-| `ptr` | 383 | 374 (97.7%) | 9 |
-| `slice` | 212 | 142 (67.0%) | 70 |
-| `convert` | 190 | 190 (100%) | 0 |
-| `mem` | 40 | 40 (100%) | 0 |
-| `time` | 24 | 24 (100%) | 0 |
-| `alloc` | 14 | 14 (100%) | 0 |
-| `ffi` | 14 | 13 (92.9%) | 1 |
-| 9 smaller modules | 13 | 12 | 1 |
+ESBMC agrees with Kani on 1,792 harnesses and fails to reach a verdict on the others. Agreement barely depends on the kind of harness (1,175 of 1,236 contract harnesses, 617 of 652 plain proofs), but it depends a lot on the module (cf. Figure 2).
 
 <img src="{{ '/assets/img/blog/2026-11-30-esbmc-kani-results.svg' | relative_url }}" alt="Horizontal bar chart of ESBMC's results by module. Each bar splits into harnesses where ESBMC agrees with Kani and harnesses with no verdict. num 602 of 604, intrinsics 381 of 394, ptr 374 of 383, slice 142 of 212, convert 190 of 190, mem 40 of 40, time 24 of 24, alloc 14 of 14, ffi 13 of 14, and 9 smaller modules 12 of 13. Slice has by far the largest no-verdict share." style="width:100%;height:auto;background:#fff;padding:8px;border-radius:4px">
 
