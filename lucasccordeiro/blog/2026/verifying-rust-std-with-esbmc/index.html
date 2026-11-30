@@ -452,7 +452,7 @@ pub const unsafe fn unchecked_mul(self, rhs: Self) -&gt; Self
 
 <p><em>Figure 1. Kani compiles each harness to a CBMC GOTO binary. CBMC is Kani’s back end; ESBMC reads the same binary.</em></p>
 
-<p>We took all 1,888 harnesses in verify-rust-std at the merge of <a href="https://github.com/model-checking/verify-rust-std/pull/766" rel="external nofollow noopener" target="_blank">#766</a>, compiled by the Kani commit the challenge’s CI pins (<code class="language-plaintext highlighter-rouge">53cb531</code>): 1,236 contract harnesses such as the one above and 652 plain <code class="language-plaintext highlighter-rouge">#[kani::proof]</code> harnesses. Kani’s own CI verifies all 1,888 as expected, which means success for 1,772 and a failing check for the other 116 (for example, a harness marked <code class="language-plaintext highlighter-rouge">should_panic</code>). Each tool was limited to 900 s and 15 GB per harness on one core under BenchExec. We used ESBMC with k-induction for most harnesses; for a harness with a loop contract, it replaces the loop with its invariant. Both tools assumed that <code class="language-plaintext highlighter-rouge">malloc</code> never fails.</p>
+<p>We took all 1,888 harnesses in verify-rust-std at the merge of <a href="https://github.com/model-checking/verify-rust-std/pull/766" rel="external nofollow noopener" target="_blank">#766</a>, compiled by the Kani commit the challenge’s CI pins (<code class="language-plaintext highlighter-rouge">53cb531</code>): 1,236 contract harnesses such as the one above and 652 plain <code class="language-plaintext highlighter-rouge">#[kani::proof]</code> harnesses. Kani’s own CI verifies all 1,888 as expected, which means success for 1,772 and a failing check for the other 116 (for example, a harness marked <code class="language-plaintext highlighter-rouge">should_panic</code>). Each tool was limited to 900 s and 15 GB per harness on one core under BenchExec <a class="citation" href="#beyer2019reliable">[7]</a>. We used ESBMC with k-induction for most harnesses; for a harness with a loop contract, it replaces the loop with its invariant. Both tools assumed that <code class="language-plaintext highlighter-rouge">malloc</code> never fails.</p>
 
 <h2 id="results">Results</h2>
 
@@ -599,6 +599,9 @@ The pointer’s bits are the object number and offset, so <code class="language-
 </li>
 <li>
 <span id="dantas2026esbmc">[6] P. V. Dantas, L. C. Cordeiro, and W. S. S. Júnior, “ESBMC: A Survey of Its Evolution, Integration, and Future Directions in Formal Software Verification,” <i>CoRR</i>, vol. abs/2605.26169, 2026, doi: 10.48550/arXiv.2605.26169.</span> <a href="https://doi.org/10.48550/arXiv.2605.26169" rel="external nofollow noopener" target="_blank">DOI</a>
+</li>
+<li>
+<span id="beyer2019reliable">[7] D. Beyer, S. Löwe, and P. Wendler, “Reliable benchmarking: requirements and solutions,” <i>International Journal on Software Tools for Technology Transfer</i>, vol. 21, no. 1, pp. 1–29, 2019, doi: 10.1007/s10009-017-0469-y.</span> <a href="https://doi.org/10.1007/s10009-017-0469-y" rel="external nofollow noopener" target="_blank">DOI</a>
 </li>
 </ul>
 
