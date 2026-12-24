@@ -123,13 +123,13 @@ cv:
           For the project "Combining Formal Methods with Large Language Models in ESBMC: Enabling
           Automated Program Verification through AI/ML" (Fall 2025 cycle).
 
-      - name: 56 medals at the international competitions on software verification and testing
+      - name: 74 medals at the international competitions on software verification and testing
         awarder: SV-COMP and Test-Comp, held with ETAPS
-        date: 2012-2026
+        date: 2012-2027
         summary: >
-          Gold, silver and bronze medals across fifteen editions of SV-COMP and eight of Test-Comp,
-          for ESBMC, FuSeBMC, JBMC, DepthK and Map2Check. Most recently three gold medals at
-          Test-Comp 2026 and one gold and one silver at SV-COMP 2026.
+          Gold, silver and bronze medals across sixteen editions of SV-COMP and nine of Test-Comp,
+          for ESBMC, FuSeBMC, JBMC, DepthK and Map2Check. Most recently three gold and two bronze
+          medals at Test-Comp 2027 and one gold, four silver and eight bronze at SV-COMP 2027.
 
       - name: ACM SIGSOFT Distinguished Paper Award
         awarder: 39th IEEE/ACM International Conference on Automated Software Engineering (ASE)
