@@ -9,8 +9,8 @@ CAREER SUMMARY
          • 192 reviewed publications, including 44 journal papers, 148 workshop/conference contributions, 1 edited
            book, and 4 book chapters; h-index 36, Amazon Research Award in Automated Reasoning (Fall 2025), Best
            Paper Award at SBESC’15 and SAC’08, Distinguished Paper Award at ASE’24 and ICSE’11, Most Influen-
-           tial Paper Award at ASE’23, Best Tool Paper Award at SBSeg’23, and 56 awards from the Intl. Competitions
-           on Software Verification (SV-COMP) and Testing (Test-Comp) at TACAS/FASE 2012-2026.
+           tial Paper Award at ASE’23, Best Tool Paper Award at SBSeg’23, and 74 awards from the Intl. Competitions
+           on Software Verification (SV-COMP) and Testing (Test-Comp) at TACAS/FASE 2012-2027.
          • Director of Business Engagement and Innovation in the Department of Computer Science at the University of
            Manchester, UK.
          • Director of the ARM Centre of Excellence at the University of Manchester, UK.
@@ -1091,7 +1091,7 @@ AWARDS
    such as the Most Influential Paper Award at ASE’23 and the ACM SIGSOFT Distinguished Paper Awards at ASE’24 and
    ICSE’11 demonstrate that our research has made a lasting impact in both academia and industry. An Amazon Research
    Award in Automated Reasoning (Fall 2025) further recognises the industrial relevance of combining formal methods
-   with large language models in ESBMC. Since 2012, we have won more than fifty-five medals at the International Compe-
+   with large language models in ESBMC. Since 2012, we have won more than seventy medals at the International Compe-
    titions on Software Verification (SV-COMP) and Software Testing (Test-Comp), held with ETAPS. These achievements
    demonstrate our impact, as our tools, especially the open-source bounded model checker ESBMC and related projects
    such as FuSeBMC, are consistently among the top performers worldwide. We have also received best paper and best
@@ -1101,16 +1101,22 @@ AWARDS
       1. Amazon Research Award in Automated Reasoning (Fall 2025 cycle), Amazon Science, for the project Combining
          Formal Methods with Large Language Models in ESBMC: Enabling Automated Program Veriﬁcation through
          AI/ML.
-     2. Three gold medals in the 8th Intl. Competition on Software Testing (Test-Comp) at the 29th Intl. Conf. on Fun-
+     2. Three gold and two bronze medals in the 9th Intl. Competition on Software Testing (Test-Comp) at the 30th Intl.
+        Conf. on Fundamental Approaches to Software Engineering (FASE’27), European Joint Conference on Theory and
+        Practice of Software (ETAPS).
+     3. One gold, four silver and eight bronze medals in the 16th Intl. Competition on Software Veriﬁcation (SV-COMP)
+        at the 33rd Intl. Conf. on Tools and Algorithms for the Construction and Analysis of Systems (TACAS’27),
+        European Joint Conference on Theory and Practice of Software (ETAPS).
+     4. Three gold medals in the 8th Intl. Competition on Software Testing (Test-Comp) at the 29th Intl. Conf. on Fun-
         damental Approaches to Software Engineering (FASE’26), European Joint Conference on Theory and Practice of
         Software (ETAPS).
-     3. One gold and one silver medal in the 15th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 32nd
+     5. One gold and one silver medal in the 15th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 32nd
         Intl. Conf. on Tools and Algorithms for the Construction and Analysis of Systems (TACAS’26), European Joint
         Conference on Theory and Practice of Software (ETAPS).
-     4. Two gold and one silver medals in the 7th Intl. Competition on Software Testing (Test-Comp) at the 28th Intl. Conf.
+     6. Two gold and one silver medals in the 7th Intl. Competition on Software Testing (Test-Comp) at the 28th Intl. Conf.
         on Fundamental Approaches to Software Engineering (FASE’25), European Joint Conference on Theory and Prac-
         tice of Software (ETAPS).
-     5. Two silver medals in the 14th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 31st Intl. Conf. on Tools
+     7. Two silver medals in the 14th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 31st Intl. Conf. on Tools
         and Algorithms for the Construction and Analysis of Systems (TACAS’25), European Joint Conference on Theory
         and Practice of Software (ETAPS).
 
@@ -1118,80 +1124,80 @@ AWARDS
 
 
                                                            23
- 6. Award in the contest for contributions of a new verification tool to the Verifying the Rust Standard Library pro-
+  8. Award in the contest for contributions of a new verification tool to the Verifying the Rust Standard Library pro-
     ject, Rust Foundation / Amazon Web Services, 2025.
- 7. Distinguished paper award at the 39th IEEE/ACM International Conference on Automated Software Engineering
+ 9. Distinguished paper award at the 39th IEEE/ACM International Conference on Automated Software Engineering
     (ASE 2024, ACM Special Interest Group on Software Engineering (SIGSOFT).
- 8. Three gold and three silver medals in the 6th Intl. Competition on Software Testing (Test-Comp) at the 27th Intl.
+ 10. Three gold and three silver medals in the 6th Intl. Competition on Software Testing (Test-Comp) at the 27th Intl.
     Conf. on Fundamental Approaches to Software Engineering (FASE’24), European Joint Conference on Theory and
     Practice of Software (ETAPS).
- 9. One silver medal in the 13th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 30th Intl. Conf. on Tools
+ 11. One silver medal in the 13th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 30th Intl. Conf. on Tools
     and Algorithms for the Construction and Analysis of Systems (TACAS’24), European Joint Conference on Theory
     and Practice of Software (ETAPS).
-10. Most Influential Paper Award at the 38th IEEE/ACM International Conference on Automated Software Enginee-
+ 12. Most Influential Paper Award at the 38th IEEE/ACM International Conference on Automated Software Enginee-
     ring (ASE 2023).
-11. Three gold and three bronze medals in the 5th Intl. Competition on Software Testing (Test-Comp) at the 26th Intl.
+ 13. Three gold and three bronze medals in the 5th Intl. Competition on Software Testing (Test-Comp) at the 26th Intl.
     Conf. on Fundamental Approaches to Software Engineering (FASE’23), European Joint Conference on Theory and
     Practice of Software (ETAPS).
-12. One gold medal in the 12th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 29th Intl. Conf. on Tools
+ 14. One gold medal in the 12th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 29th Intl. Conf. on Tools
     and Algorithms for the Construction and Analysis of Systems (TACAS’23), European Joint Conference on Theory
     and Practice of Software (ETAPS).
-13. Best Tool Paper Award at 23rd Brazilian Symposium on Information and Computational Systems Security (SB-
+ 15. Best Tool Paper Award at 23rd Brazilian Symposium on Information and Computational Systems Security (SB-
     Seg’23), Brazilian Computing Society (SBC).
-14. Three gold medals in the 4th Intl. Competition on Software Testing (Test-Comp) at the 25th Intl. Conf. on Fun-
+ 16. Three gold medals in the 4th Intl. Competition on Software Testing (Test-Comp) at the 25th Intl. Conf. on Fun-
     damental Approaches to Software Engineering (FASE’22), European Joint Conference on Theory and Practice of
     Software (ETAPS).
-15. One silver medal in the 11th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 28th Intl. Conf. on Tools
+ 17. One silver medal in the 11th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 28th Intl. Conf. on Tools
     and Algorithms for the Construction and Analysis of Systems (TACAS’22), European Joint Conference on Theory
     and Practice of Software (ETAPS).
-16. One gold and one bronze medal in the 3rd Intl. Competition on Software Testing (Test-Comp) at the 24th Intl.
+ 18. One gold and one bronze medal in the 3rd Intl. Competition on Software Testing (Test-Comp) at the 24th Intl.
     Conf. on Fundamental Approaches to Software Engineering (FASE’21), European Joint Conference on Theory and
     Practice of Software (ETAPS).
-17. One bronze medal in the 10th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 27th Intl. Conf. on
+ 19. One bronze medal in the 10th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 27th Intl. Conf. on
     Tools and Algorithms for the Construction and Analysis of Systems (TACAS’21), European Joint Conference on
     Theory and Practice of Software (ETAPS).
-18. One silver and one bronze medal in the 9th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 26th
+ 20. One silver and one bronze medal in the 9th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 26th
     Intl. Conf. on Tools and Algorithms for the Construction and Analysis of Systems (TACAS’20), European Joint
     Conference on Theory and Practice of Software (ETAPS).
-19. One bronze medal in the 2nd Intl. Competition on Software Testing (Test-Comp) at the 23rd Intl. Conf. on Fun-
+ 21. One bronze medal in the 2nd Intl. Competition on Software Testing (Test-Comp) at the 23rd Intl. Conf. on Fun-
     damental Approaches to Software Engineering (FASE’20), European Joint Conference on Theory and Practice of
     Software (ETAPS).
-20. One gold and one bronze medal in the 8th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 25th
+ 22. One gold and one bronze medal in the 8th Intl. Competition on Software Veriﬁcation (SV-COMP) at the 25th
     Intl. Conf. on Tools and Algorithms for the Construction and Analysis of Systems (TACAS’19), European Joint
     Conference on Theory and Practice of Software (ETAPS).
-21. One silver and two bronze medals in the 7th Intl. Competition on Software Veriﬁcation at the 24th Intl. Conf. on
+ 23. One silver and two bronze medals in the 7th Intl. Competition on Software Veriﬁcation at the 24th Intl. Conf. on
     Tools and Algorithms for the Construction and Analysis of Systems (TACAS’18), European Joint Conference on
     Theory and Practice of Software (ETAPS).
 
 
                                                       24
-   22. One silver and one bronze medal in the 6th Intl. Competition on Software Veriﬁcation at the 23th Intl. Conf. on
+    24. One silver and one bronze medal in the 6th Intl. Competition on Software Veriﬁcation at the 23th Intl. Conf. on
        Tools and Algorithms for the Construction and Analysis of Systems (TACAS’17), European Joint Conference on
        Theory and Practice of Software (ETAPS).
-   23. Productivity in Research Grant from the National Council for Scientific and Technological Development (CNPq),
+   25. Productivity in Research Grant from the National Council for Scientific and Technological Development (CNPq),
        2016.
-   24. One gold and one silver medal in the 5th Intl. Competition on Software Veriﬁcation at the 22th Intl. Conf. on Tools
+   26. One gold and one silver medal in the 5th Intl. Competition on Software Veriﬁcation at the 22th Intl. Conf. on Tools
        and Algorithms for the Construction and Analysis of Systems (TACAS’16), European Joint Conference on Theory
        and Practice of Software (ETAPS).
-   25. Best paper award in the V Brazilian Symposium on Computing Systems Engineering, Brazilian Computer Society
+   27. Best paper award in the V Brazilian Symposium on Computing Systems Engineering, Brazilian Computer Society
        (SBC), 2015.
-   26. Two gold and two bronze medals in the 4th Intl. Competition on Software Veriﬁcation at the 21st Intl. Conf. on Tools
+   28. Two gold and two bronze medals in the 4th Intl. Competition on Software Veriﬁcation at the 21st Intl. Conf. on Tools
        and Algorithms for the Construction and Analysis of Systems (TACAS’15), European Joint Conference on Theory
        and Practice of Software (ETAPS).
-   27. One gold medal in the 3rd Intl. Competition on Software Veriﬁcation at the 20th Intl. Conf. on Tools and Algorithms
+   29. One gold medal in the 3rd Intl. Competition on Software Veriﬁcation at the 20th Intl. Conf. on Tools and Algorithms
        for the Construction and Analysis of Systems (TACAS’14), European Joint Conference on Theory and Practice of
        Software (ETAPS).
-   28. Two silver and three bronze medals in the 2nd Intl. Competition on Software Veriﬁcation at the 19th Intl. Conf.
+   30. Two silver and three bronze medals in the 2nd Intl. Competition on Software Veriﬁcation at the 19th Intl. Conf.
        on Tools and Algorithms for the Construction and Analysis of Systems (TACAS’13), European Joint Conference on
        Theory and Practice of Software (ETAPS).
-   29. Two gold and one bronze medals in the 1st Intl. Competition on Software Veriﬁcation at the 18th Intl. Conf. on Tools
+   31. Two gold and one bronze medals in the 1st Intl. Competition on Software Veriﬁcation at the 18th Intl. Conf. on Tools
        and Algorithms for the Construction and Analysis of Systems (TACAS’12), European Joint Conference on Theory
        and Practice of Software (ETAPS).
-   30. Distinguished paper award at the 33rd International Conference on Software Engineering (ICSE’11), ACM Special
+   32. Distinguished paper award at the 33rd International Conference on Software Engineering (ICSE’11), ACM Special
        Interest Group on Software Engineering (SIGSOFT).
-    31. Best paper award in the 23rd ACM Symposium on Applied Computing: Track on Real-Time Systems (SAC’08),
+    33. Best paper award in the 23rd ACM Symposium on Applied Computing: Track on Real-Time Systems (SAC’08),
         ACM Special Interest Group on Applied Computing (SIGAPP).
-   32. ORSAS Graduate Fellowship, Overseas Research Students Awards Scheme (ORSAS).
+   34. ORSAS Graduate Fellowship, Overseas Research Students Awards Scheme (ORSAS).
 
 PH.D. EXAMINATIONS
   I acted as an External Examiner for the Ph.D. candidates:
