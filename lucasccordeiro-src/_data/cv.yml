@@ -198,14 +198,14 @@ cv:
     Supervision:
       - label: Doctoral
         details: >
-          14 PhD theses completed and three in progress, on bounded model checking, hybrid fuzzing,
+          14 PhD theses completed and five in progress, on bounded model checking, hybrid fuzzing,
           neural network verification and repair, and privacy-preserving distributed learning.
       - label: Masters and undergraduate
         details: 3 MPhil dissertations, 35 MSc dissertations, 30 final year projects, 6 scientific initiations and 10 internships.
       - label: External PhD examination
         details: >
-          External examiner for 13 PhD candidates at Manchester, Bristol, Edinburgh, Essex, Lancaster,
-          UWE, IIT Kanpur, Gran Sasso Science Institute, USP, UFAM and UFMG.
+          External examiner for 14 PhD candidates at Manchester, Bristol, Edinburgh, Essex, Lancaster,
+          UWE, IIT Kanpur, Gran Sasso Science Institute, Ca' Foscari University of Venice, USP, UFAM and UFMG.
 
     Teaching:
       - label: Software Security
