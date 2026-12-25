@@ -1004,6 +1004,7 @@ SUPERVISIONS
 
 PROFESSIONAL ACTIVITIES
    Technical Program Committee (TPC) Member
+ · ACM International Conference on the Foundations of Software Engineering (FSE), Research Papers track, 2027.
  · 35th International Joint Conference on Artiﬁcial Intelligence – 29th European Conference on Artiﬁcial Intelligence (IJCAI–
    ECAI), 2026.
  · 21st International Conference on Evaluation of Novel Approaches to Software Engineering (ENASE), 2026.
